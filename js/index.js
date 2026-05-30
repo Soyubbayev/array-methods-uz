@@ -23,14 +23,6 @@ function capitalizeText(){
 }
 console.log(capitalizeText());
 
-let arr1 = [1, 2, 3]
-let arr2 = [6, 7, 8]
-function evenNumbers(){
-  return [...arr1, ...arr2]
-  .filter(item => item % 2 === 0)
-}
-console.log(evenNumbers());
-
 let web ="javascript"
 function reverseText(){
   return web
